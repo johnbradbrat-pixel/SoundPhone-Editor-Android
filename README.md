@@ -1,5 +1,5 @@
 # SoundPhone-Editor-Android
-A native Android editor for SoundFont (SF2) banks, with its own sound engine. No WebView, no internet, no account.**
+A native Android editor for SoundFont (SF2) banks, with its own sound engine. no internet, no account.**
 
 
 | Undo history | about 60 steps per bank, not kept in drafts |
